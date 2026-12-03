@@ -4,19 +4,18 @@
 	<parent>
 		<groupId>org.cytoscape</groupId>
 		<artifactId>parent</artifactId>
-		<version>3.10.5</version>
+		<version>3.10.6</version>
 		<relativePath>../parent</relativePath>
 	</parent>
 
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>org.cytoscape.app-developer</groupId>
 	<artifactId>cytoscape</artifactId>
-	<version>3.10.5</version>
 
 	<properties>
-		<cytoscape.api.version>3.10.5</cytoscape.api.version>
-		<cytoscape.impl.version>3.10.5</cytoscape.impl.version>
-		<cytoscape.distribution.version>3.10.5</cytoscape.distribution.version>
+		<cytoscape.api.version>3.10.6</cytoscape.api.version>
+		<cytoscape.impl.version>3.10.6</cytoscape.impl.version>
+		<cytoscape.distribution.version>3.10.6</cytoscape.distribution.version>
 	</properties>
 
 	<name>Distribution</name>
